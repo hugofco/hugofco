@@ -1,4 +1,4 @@
-## Hi! 👋 <img src="https://cdn.lospec.com/gallery/coffee-mug-239453.gif" width="106" height="86">
+## Hi! 👋 <img src="https://cdn.lospec.com/gallery/coffee-mug-239453.gif" width="53" height="43">
 
 I'm a software developer, Computer Science student at the Federal Institute of Brasilia and a hobbyist of many things.
 
