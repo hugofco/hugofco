@@ -4,6 +4,4 @@
   </a>
 </p>
 
-<div align="left">
-  <h4>I'm interested in back-end development, embedded systems, homemade automation, games and DevOps</h4>
-</div>
+I'm interested in back-end development, embedded systems, homemade automation, games and DevOps
