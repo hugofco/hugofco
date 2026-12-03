@@ -1,4 +1,4 @@
-<p align="left">
+<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=c,cpp,python,django,fastapi,mysql,linux,docker,arduino,godot&theme=dark" />
   </a>
