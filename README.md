@@ -1,6 +1,6 @@
 **Hi! 👋** 
 
-I'm a software developer, Computer Science student at the Federal Institute of Brasilia, and a hobbyist of many things
+I'm a software developer, Computer Science student at the Federal Institute of Brasilia and a hobbyist of many things.
 
 *This is my [personal website/portfolio](https://github.com/hugofco) (still a work in progress)*
 
