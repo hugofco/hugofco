@@ -4,7 +4,7 @@ I'm a software developer, Computer Science student at the Federal Institute of B
 
 This is my [personal website/portfolio](https://github.com/hugofco) *(still a work in progress)*
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,django,fastapi,mysql,html,css,linux,docker,arduino,godot&theme=dark">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,django,fastapi,mysql,html,css,linux,docker,arduino,godot&theme=dark"> <img src="https://cdn.lospec.com/gallery/coffee-mug-239453.gif" width="80" height="68">
 
 *The stuff I use most^*
 
