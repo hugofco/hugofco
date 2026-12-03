@@ -6,6 +6,7 @@ This is my [personal website/portfolio](https://github.com/hugofco) *(still a wo
 
 
 <img src="https://skillicons.dev/icons?i=c,cpp,python,django,fastapi,grafana,prometheus,nginx,mysql,html,css,linux,docker,arduino,godot&theme=dark" />
+
 *The stuff I use most^*
 
 I'm interested in back-end development, embedded systems, robotics and automation, game making and DevOps.
