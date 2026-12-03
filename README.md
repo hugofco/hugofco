@@ -5,7 +5,7 @@ I'm a software developer, Computer Science student at the Federal Institute of B
 This is my [personal website/portfolio](https://github.com/hugofco) *(still a work in progress)*
 
 <details>
-<summary>This is what I use the most</summary>
+<summary><h5>This is what I use the most</h5></summary>
 
 <img src="https://skillicons.dev/icons?i=c,cpp,python,django,fastapi,mysql,linux,docker,arduino,godot&theme=dark" />
 
