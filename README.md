@@ -4,4 +4,5 @@
   </a>
 </p>
 
-I'm interested in back-end development, embedded systems, homemade automation, games and DevOps
+**Hi! I'm a Computer Science Student at IFB, software developer, and a hobbyist of many things
+I'm interested in back-end development, embedded systems, homemade automation, games and DevOps**
