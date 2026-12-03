@@ -1,10 +1,10 @@
-## Hi! 👋
+## Hi! 👋 <img src="https://cdn.lospec.com/gallery/coffee-mug-239453.gif" width="106" height="86">
 
 I'm a software developer, Computer Science student at the Federal Institute of Brasilia and a hobbyist of many things.
 
 This is my [personal website/portfolio](https://github.com/hugofco) *(still a work in progress)*
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,django,fastapi,mysql,html,css,linux,docker,arduino,godot&theme=dark"> <img src="https://cdn.lospec.com/gallery/coffee-mug-239453.gif" width="106" height="86">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,django,fastapi,mysql,html,css,linux,docker,arduino,godot&theme=dark">
 
 *The stuff I use most^*
 
