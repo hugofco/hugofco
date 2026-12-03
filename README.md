@@ -1,4 +1,4 @@
-## Hi! 👋 <img src="" width="53" height="43">
+## Hi! 👋
 
 I'm a software developer, Computer Science student at the Federal Institute of Brasilia and a hobbyist of many things.
 
