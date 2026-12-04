@@ -1,4 +1,4 @@
-## Hi! 👋
+## Welcome!
 
 I'm a software developer, Computer Science student at the Federal Institute of Brasilia and a hobbyist of many things.
 
