@@ -8,4 +8,4 @@ This is my [personal website/portfolio](https://github.com/hugofco) *(still a wo
 
 *The stuff I use most ^*
 
-I'm interested in back-end development, embedded systems, robotics and automation, game making and DevOps.
+I'm interested in back-end development, embedded systems, robotics, automation, game making and DevOps.
