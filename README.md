@@ -9,4 +9,3 @@ This is my [personal website/portfolio](https://github.com/hugofco) *(still a wo
 *The stuff I use most ^*
 
 I'm interested in back-end development, embedded systems, robotics, automation, game making and DevOps.
-Here's a change so that I can test vscode's git sync settings :D
